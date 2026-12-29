@@ -15,7 +15,7 @@ Requirement → System Design → UI/UX → Development → Integration → Test
 - ฐานข้อมูล `game_dev` มี 29 คอลเลกชัน พร้อมกฎตรวจข้อมูลและดัชนี ผ่านการทดสอบทั้งในเครื่องและบน Atlas
 - โปรเจกต์ Next.js ซึ่งหน้าเว็บยังเป็นหน้าเริ่มต้น
 - ตั้ง Git และเชื่อม GitHub แล้วที่ [tpp72/power-platform-game](https://github.com/tpp72/power-platform-game)
-- เว็บต่อฐานข้อมูลผ่าน `src/db/app.ts` และตรวจได้ที่ `GET /api/v1/health` ส่วน `vercel.json` ตั้งภูมิภาคสิงคโปร์ ยังไม่ได้สร้างโปรเจกต์บน Vercel
+- เว็บต่อฐานข้อมูลผ่าน `src/db/app.ts` และตรวจได้ที่ `GET /api/v1/health` ส่วน `vercel.json` ตั้งภูมิภาคสิงคโปร์ เว็บอยู่ที่ [power-platform-game.vercel.app](https://power-platform-game.vercel.app) แต่ยังต่อ Atlas ไม่ติด
 
 ## ยังไม่ได้ทำ เรียงตามลำดับที่แนะนำ
 

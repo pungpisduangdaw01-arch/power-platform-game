@@ -7,7 +7,7 @@ const headers = { "Cache-Control": "no-store" };
 export async function GET() {
   await connection();
   try {
-    await getAppDb().command({ ping: 1 });
+    await (await getAppDb()).command({ ping: 1 });
     return Response.json({ status: "ok", database: "connected" }, { headers });
   } catch (error) {
     // Driver messages can contain host names, so only the error type is logged.
