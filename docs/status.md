@@ -14,7 +14,7 @@ Requirement → System Design → UI/UX → Development → Integration → Test
 - Cluster `game-dev` บน Atlas รุ่น Free ที่สิงคโปร์ ใช้พัฒนาเท่านั้น ข้อจำกัดอยู่ใน System Design หัวข้อ 9.1
 - ฐานข้อมูล `game_dev` มี 29 คอลเลกชัน พร้อมกฎตรวจข้อมูลและดัชนี ผ่านการทดสอบทั้งในเครื่องและบน Atlas
 - โปรเจกต์ Next.js ซึ่งหน้าเว็บยังเป็นหน้าเริ่มต้น
-- ตั้ง Git ในเครื่องแล้ว ยังไม่ได้เชื่อม GitHub
+- ตั้ง Git และเชื่อม GitHub แล้วที่ [tpp72/power-platform-game](https://github.com/tpp72/power-platform-game)
 
 ## ยังไม่ได้ทำ เรียงตามลำดับที่แนะนำ
 
