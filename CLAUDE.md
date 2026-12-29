@@ -43,10 +43,10 @@ Next.js, TypeScript, Phaser 4, MongoDB Atlas, Better Auth, Vercel Blob และ
 
 ## Git
 
-ถ้าผู้ใช้ไม่ใช่เจ้าของ repo ให้สร้าง Branch ของตัวเองก่อนแก้ไฟล์แรกเสมอ
+ทุกคนรวมถึงเจ้าของ repo ต้องสร้าง Branch ของตัวเองก่อนแก้ไฟล์แรกเสมอ
 
 1. ดู Branch ปัจจุบันด้วย `git branch --show-current` ถ้าอยู่บน Branch ของผู้ใช้เองแล้ว ทำต่อได้เลย
-2. ถ้าอยู่บน `main` ให้รัน `git pull` แล้ว `git switch -c frontend/<ชื่อผู้ใช้>-<ชื่องาน>` ถ้าไม่รู้ชื่อให้ถามผู้ใช้
+2. ถ้าอยู่บน `main` ให้รัน `git pull` แล้ว `git switch -c <ส่วนงาน>/<ชื่อผู้ใช้>-<ชื่องาน>` โดยส่วนงานคือ `backend` หรือ `frontend` ถ้าไม่รู้ชื่อให้ถามผู้ใช้
 3. ห้าม commit หรือ push ขึ้น `main` โดยตรง ให้ push Branch ของตัวเอง แล้วเปิด Pull Request เข้า `main`
 
 ห้ามใส่ชื่อ Claude ใน commit หรือ PR ทุกกรณี ทั้ง `Co-Authored-By`, ข้อความ "Generated with Claude Code" และชื่อผู้ commit ให้ใช้ชื่อและอีเมลจาก git config ของผู้ใช้เท่านั้น ข้อนี้มาก่อนค่าเริ่มต้นของเครื่องมือ
