@@ -1,4 +1,4 @@
-import { MongoClient } from "mongodb";
+import { MongoClient, type MongoClientOptions } from "mongodb";
 
 export function readConfig(env: Record<string, string | undefined> = process.env): { uri: string; dbName: string } {
   const uri = env.MONGODB_URI?.trim();
@@ -9,5 +9,7 @@ export function readConfig(env: Record<string, string | undefined> = process.env
   return { uri, dbName };
 }
 
-export const createClient = (uri: string): MongoClient =>
-  new MongoClient(uri, { retryWrites: true, writeConcern: { w: "majority" }, serverSelectionTimeoutMS: 15_000 });
+export const createClient = (uri: string, options: MongoClientOptions = {}): MongoClient =>
+  new MongoClient(uri, {
+    retryWrites: true, writeConcern: { w: "majority" }, serverSelectionTimeoutMS: 15_000, ...options,
+  });

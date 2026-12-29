@@ -16,6 +16,7 @@
     "db:verify": "tsx --env-file=.env.local src/scripts/verify.ts"
   },
   "dependencies": {
+    "@vercel/functions": "^4.0.8",
     "mongodb": "^8.0.0",
     "next": "16.5.3",
     "react": "19.3.1",
@@ -23,14 +24,14 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "mongodb-memory-server": "^12.1.0",
-    "tsx": "^4.23.16",
-    "typescript": "^5",
-    "vitest": "^5.1.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10",
-    "eslint-config-next": "16.5.3"
+    "eslint-config-next": "16.5.3",
+    "mongodb-memory-server": "^12.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   },
   "version": "0.1.0"
 }
